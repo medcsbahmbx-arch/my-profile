@@ -1,0 +1,93 @@
+<html>
+<head>
+<title>Formulaire</title>
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+ <form>
+<fieldset>
+<legend id="titre">Coordonées/Condidature Grand Tunis</legend>
+<table>
+<tr>
+ <td><Label>Civilité:</Label></td>
+<td colspan="2">
+<input type ="radio" name ="civilit">Mademoiselle
+<input type ="radio" name ="civilit" checked>Madame
+<input type ="radio" name ="civilit">Monsieur
+</td>
+</tr>
+<tr>
+<td><Label class="important">Nom:</Label></td>
+<td><input type="text" name ="nom" id ="nom" placeholder="entrer votre nom"></td>
+</tr>
+
+<tr>
+<td><Label class="important">prenom :</Label></td>
+<td><input type="text" name ="prenom" id ="prenom" placeholder="entrer votre prenom"></td>
+</tr>
+
+<tr>
+<td><Label>Date de naissance :</Label></td>
+<td><input type="date" name ="date" id ="date"></td>
+</tr>
+
+
+
+<tr>
+<td><Label class="important">Mail:</Label></td>
+<td><input type="email" name ="date" id ="date"></td>
+</tr>
+
+<tr>
+<td><Label class="important">Mail:</Label></td>
+<td></td><input type="email" name ="date" id ="date"></td></tr>
+
+
+<tr>
+<td>
+<Label class="important"> Page Personnelle:  </td>
+<td><input type="url" name ="date" id ="date"></td></tr>
+
+<tr> <td><Label class="important">Adresse:           </Label></td>
+<td><textarea name="adr" id="adr" rows="3" col="6" placeholder="Rue cite délégation"></textarea></td></tr>
+<tr>
+<td>
+<Label class="important">Code postal:</Label></td>
+<td>
+<input type="text" name ="prenom" id ="prenom"></td></tr>
+<tr>
+<td>
+<Label class="important">Gouvernorat:</Label></td>
+<td><select name="gov" id="idgov">
+<option value="T">Tunis</option>
+<option value="B">Ben Arous</option>
+<option value="M">Manouba</option>
+<option value="A">Ariana</option>
+</select></td>
+</table>
+</fieldset>
+<fieldset>
+<legend id="titre">Competences</legend>
+<table>
+    <tr><td><Label class="important">Plateforme(s):</Label></td>
+<td><input type ="checkbox" checked name ="Plateforme">Windows
+<input type ="checkbox" name ="Plateforme" checked>Macintosh
+<input type ="checkbox" name ="Plateforme">Unix</td>
+</tr>
+<tr>
+<td rowspan="2"><input type="reset" value = "Effacer"></td>
+<td rowspan="2" ><input type="submit" value = "Soumettre le formulaire"></td></tr>
+</table>
+</fieldset>
+ </form>   
+</body>
+</html>
+
+
+
+
+
+
+
